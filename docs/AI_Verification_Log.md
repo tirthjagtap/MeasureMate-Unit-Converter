@@ -3,4 +3,4 @@ AI assisted with source code, design, tests and documentation. Official case stu
 
 
 ## Student verification — 15 December 2026
-Live GitHub Pages site opened successfully. Student supplied seven screenshots verifying overview, all seven sample conversions, prompt-based console output, floating-point precision, zero, empty input rejection and PowerShell tests (22 passed, 0 failed). All seven PNG files were verified present in GitHub. Copy and print remain unverified.
+Live GitHub Pages site opened successfully. Student supplied seven screenshots verifying overview, all seven sample conversions, prompt-based console output, floating-point precision, zero, empty input rejection and PowerShell tests (22 passed, 0 failed). All seven PNG files were verified present in GitHub. Copy and print were subsequently confirmed working by the student.
