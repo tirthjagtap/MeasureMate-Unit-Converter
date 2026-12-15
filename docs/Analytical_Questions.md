@@ -1,0 +1,7 @@
+# Analytical questions
+## Q1. Why named constants?
+They identify the meaning of each factor, improve readability and consistency, avoid repeated magic numbers, and allow one controlled change instead of editing every formula.
+## Q2. Floating-point errors and toFixed()
+JavaScript Number uses IEEE 754 double-precision binary floating point. Fractions such as 0.1 cannot be represented exactly in binary. Thus 0.1 + 0.2 evaluates to 0.30000000000000004, and strict equality with 0.3 is false. toFixed(3) returns the string "0.300"; it does not change the stored number. Math.abs(sum - 0.3) < 1e-12 is true for this example. Keep intermediate values unrounded and format only the final output. The shop sees three decimals, but the conversion factors and binary representation still limit accuracy.
+## Q3. Limitations of prompt()
+Blocking modal dialogs interrupt workflow, provide limited input controls and accessibility, require repeated interaction, leave no persistent visible slip, and are difficult to integrate with billing systems. A labeled responsive form, reusable conversion functions, validation, visible results and printable slips improve usability. Future billing integration and accessible feedback could extend this project.
