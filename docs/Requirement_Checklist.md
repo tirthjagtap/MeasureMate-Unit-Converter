@@ -13,5 +13,5 @@
 | README genuine screenshot | screenshots/ instructions | Verified; seven screenshots uploaded |
 | Public repository | GitHub | Published |
 | LISA submission | Student portal | Pending |
-| Optional website, copy, print, responsive design | index.html, CSS, app.js | Core form verified; copy/print pending |
+| Optional website, copy, print, responsive design | index.html, CSS, app.js | Core form verified; copy/print confirmed by student |
 | Optional Pages deployment | GitHub | Deployed and student verified |
