@@ -84,4 +84,4 @@ Total: 22 passed, 0 failed. See results/test_results.txt for actual TAP output. 
 All seven conversions and display strings passed automated tests. Zero is valid; negatives and invalid inputs are rejected. Very large values are rejected to preserve fixed-decimal formatting. No intermediate rounding is applied. The website is implemented but browser verification and screenshots are pending. Future work: billing integration, persistent slips and further accessibility testing.
 
 ## Publication and AI disclosure
-GitHub and Pages not yet published. AI assisted in implementation, tests and documentation; student review and local verification are required. See docs/AI_Verification_Log.md and docs/Requirement_Checklist.md.
+Source code published in this public GitHub repository. GitHub Pages deployment and genuine browser screenshots are pending. AI assisted in implementation, tests and documentation; student review and local verification are required. See docs/AI_Verification_Log.md and docs/Requirement_Checklist.md.
