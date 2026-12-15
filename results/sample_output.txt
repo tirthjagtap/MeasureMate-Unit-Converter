@@ -1,0 +1,19 @@
+MEASUREMATE
+Hardware-Shop Unit Conversion Slip
+----------------------------------------
+Inputs: 10.000 ft | 5.000 kg | 20.000 L
+LENGTH
+Metres                3.048 m
+Centimetres           304.800 cm
+Inches                120.000 in
+MASS
+Pounds                11.023 lb
+Grams                 5000.000 g
+VOLUME
+US gallons            5.283 US gal
+Millilitres           20000.000 mL
+0.30000000000000004
+0.1 + 0.2 = 0.30000000000000004
+toFixed(3) = 0.300
+Strict equality: false
+Within tolerance: true
