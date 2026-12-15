@@ -91,7 +91,7 @@ Blocking modal dialogs interrupt workflow, provide limited input controls and ac
 Total: 22 passed, 0 failed. See results/test_results.txt for actual TAP output. Student browser screenshots verify the live form, sample conversions, console prompts/output, precision, zero and empty-input validation. Student PowerShell run confirms 22 passed, 0 failed.
 
 ## Outcome and limitations
-All seven conversions and display strings passed automated tests. Zero is valid; negatives and invalid inputs are rejected. Very large values are rejected to preserve fixed-decimal formatting. No intermediate rounding is applied. The live website and core browser flows are verified by student screenshots. Copy and print actions have not yet been independently verified. Future work: billing integration, persistent slips and further accessibility testing.
+All seven conversions and display strings passed automated tests. Zero is valid; negatives and invalid inputs are rejected. Very large values are rejected to preserve fixed-decimal formatting. No intermediate rounding is applied. The live website and core browser flows are verified by student screenshots. Copy and print actions were confirmed working by the student. Future work: billing integration, persistent slips and further accessibility testing.
 
 ## Publication and AI disclosure
 Source code published in this public GitHub repository. GitHub Pages is deployed and seven genuine student screenshots are included. AI assisted in implementation, tests and documentation; student review remains required; local tests and core browser flows have been verified. See docs/AI_Verification_Log.md and docs/Requirement_Checklist.md.
