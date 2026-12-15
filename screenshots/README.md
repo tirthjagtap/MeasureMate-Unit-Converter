@@ -10,4 +10,4 @@ Seven genuine screenshots captured by the student on 15 December 2026.
 - [Invalid Input Test](06_Invalid_Input_Test.png)
 - [Automated Test Results](07_Automated_Test_Results.png)
 
-Copy and print functionality still require a manual check.
+Copy and print functionality were manually confirmed by the student.
