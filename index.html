@@ -1,8 +1,223 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MeasureMate | Counter tools</title><link rel="stylesheet" href="css/styles.css"></head><body>
-<!-- Semantic form and live results; scripts share one conversion engine. -->
-<header><div class="brand">▰ MeasureMate <small> / COUNTER TOOLS</small></div><span>CASE STUDY 27</span></header>
-<main><section class="intro"><p class="eyebrow">HARDWARE SHOP / UNIT CONVERTER</p><h1>Measure twice. Convert once.</h1><p>Convert length, mass and volume into counter-ready quantities with three-decimal precision.</p></section>
-<div class="layout"><section class="panel"><h2>01 / Enter quantities</h2><form id="form" novalidate><label for="feet">Length · feet (ft)</label><input id="feet" inputmode="decimal" placeholder="e.g. 10"><label for="kg">Mass · kilograms (kg)</label><input id="kg" inputmode="decimal" placeholder="e.g. 5"><label for="litres">Volume · litres (L)</label><input id="litres" inputmode="decimal" placeholder="e.g. 20"><p id="error" role="alert"></p><div class="actions"><button type="submit">Convert quantities</button><button type="reset" class="secondary">Reset</button></div></form><button id="sample" class="secondary">Load sample values</button><hr><h2>Console mode</h2><p>Open Developer Tools (F12), select Console, then run the required prompt-based converter.</p><button id="console" class="secondary">Run Console Converter</button></section>
-<section class="panel"><h2>02 / Conversion results</h2><div id="cards" class="cards" aria-live="polite"><p>Enter quantities to generate results.</p></div><h2>03 / Counter slip</h2><pre id="slip">No conversion yet.</pre><div class="actions"><button id="copy" class="secondary" disabled>Copy Slip</button><button id="print" class="secondary" disabled>Print Slip</button></div><p id="status" role="status"></p></section></div>
-<section class="panel precision"><h2>Floating-point precision</h2><pre id="precision"></pre><p>Display rounding does not change the stored number. For example, 5 kg × 2.20462 = 11.0231 lb, displayed as 11.023 lb.</p></section></main><footer>Tirth Kishor Jagtap · Roll 38 · MCA Semester I · ITM Skills University</footer>
-<script src="js/converter.js"></script><script src="js/console-converter.js"></script><script src="js/app.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>MeasureMate | Counter tools</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+
+    <!-- 1. Website Header -->
+
+    <header>
+
+        <div class="brand">
+            ▰ MeasureMate
+            <small> / COUNTER TOOLS</small>
+        </div>
+
+        <span>CASE STUDY 27</span>
+
+    </header>
+
+
+    <!-- 2. Main Content -->
+
+    <main>
+
+        <!-- Introduction Section -->
+
+        <section class="intro">
+
+            <p class="eyebrow">
+                HARDWARE SHOP / UNIT CONVERTER
+            </p>
+
+            <h1>Measure twice. Convert once.</h1>
+
+            <p>
+                Convert length, mass and volume into counter-ready
+                quantities with three-decimal precision.
+            </p>
+
+        </section>
+
+
+        <!-- 3. Main Converter Layout -->
+
+        <div class="layout">
+
+            <!-- Left Panel: Input Form -->
+
+            <section class="panel">
+
+                <h2>01 / Enter quantities</h2>
+
+                <form id="form" novalidate>
+
+                    <!-- Length Input -->
+
+                    <label for="feet">Length · feet (ft)</label>
+
+                    <input
+                        id="feet"
+                        inputmode="decimal"
+                        placeholder="e.g. 10"
+                    >
+
+
+                    <!-- Mass Input -->
+
+                    <label for="kg">Mass · kilograms (kg)</label>
+
+                    <input
+                        id="kg"
+                        inputmode="decimal"
+                        placeholder="e.g. 5"
+                    >
+
+
+                    <!-- Volume Input -->
+
+                    <label for="litres">Volume · litres (L)</label>
+
+                    <input
+                        id="litres"
+                        inputmode="decimal"
+                        placeholder="e.g. 20"
+                    >
+
+
+                    <!-- Error Message -->
+
+                    <p id="error" role="alert"></p>
+
+
+                    <!-- Form Buttons -->
+
+                    <div class="actions">
+
+                        <button type="submit">
+                            Convert quantities
+                        </button>
+
+                        <button type="reset" class="secondary">
+                            Reset
+                        </button>
+
+                    </div>
+
+                </form>
+
+
+                <!-- Sample Values Button -->
+
+                <button id="sample" class="secondary">
+                    Load sample values
+                </button>
+
+                <hr>
+
+
+                <!-- 4. Console Converter -->
+
+                <h2>Console mode</h2>
+
+                <p>
+                    Open Developer Tools (F12), select Console,
+                    then run the required prompt-based converter.
+                </p>
+
+                <button id="console" class="secondary">
+                    Run Console Converter
+                </button>
+
+            </section>
+
+
+            <!-- 5. Right Panel: Conversion Results -->
+
+            <section class="panel">
+
+                <h2>02 / Conversion results</h2>
+
+                <div id="cards" class="cards" aria-live="polite">
+
+                    <p>Enter quantities to generate results.</p>
+
+                </div>
+
+
+                <!-- Conversion Slip -->
+
+                <h2>03 / Counter slip</h2>
+
+                <pre id="slip">No conversion yet.</pre>
+
+
+                <!-- Copy and Print Buttons -->
+
+                <div class="actions">
+
+                    <button id="copy" class="secondary" disabled>
+                        Copy Slip
+                    </button>
+
+                    <button id="print" class="secondary" disabled>
+                        Print Slip
+                    </button>
+
+                </div>
+
+                <p id="status" role="status"></p>
+
+            </section>
+
+        </div>
+
+
+        <!-- 6. Floating-Point Precision Section -->
+
+        <section class="panel precision">
+
+            <h2>Floating-point precision</h2>
+
+            <pre id="precision"></pre>
+
+            <p>
+                Display rounding does not change the stored number.
+                For example, 5 kg × 2.20462 = 11.0231 lb,
+                displayed as 11.023 lb.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- 7. Student Information -->
+
+    <footer>
+        Tirth Kishor Jagtap · Roll 38 · MCA Semester I · ITM Skills University
+    </footer>
+
+
+    <!-- 8. Connect JavaScript Files -->
+
+    <script src="js/converter.js"></script>
+
+    <script src="js/console-converter.js"></script>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
