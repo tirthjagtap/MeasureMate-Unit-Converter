@@ -9,4 +9,8 @@
 | Printable range | Reject ≥ 1e21 | Exception | PASS |
 | Slip | Exact units and aligned labels | Matched | PASS |
 | Precision | Raw sum, false equality, tolerance true, formatted string | Matched | PASS |
-Total: 22 passed, 0 failed. See results/test_results.txt for actual TAP output. Browser interactions remain unverified because navigation was blocked by environment policy.
+Total: 22 passed, 0 failed. See results/test_results.txt for actual TAP output. Student browser screenshots now verify typical, zero and empty-input cases and console output.
+
+
+## Student verification — 15 December 2026
+Live GitHub Pages site opened successfully. Student supplied seven screenshots verifying overview, all seven sample conversions, prompt-based console output, floating-point precision, zero, empty input rejection and PowerShell tests (22 passed, 0 failed). All seven PNG files were verified present in GitHub. Copy and print remain unverified.
